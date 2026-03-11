@@ -1,0 +1,7 @@
+{
+  "watch": ["server"],
+  "ext": "js,json",
+  "ignore": ["server/data/*", "uploads/*", "dist/*"],
+  "exec": "node server/index.js"
+}
+
